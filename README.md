@@ -60,7 +60,7 @@
 </table>
 
 <p align="right">
-  <a href="https://xloc.id.vn">Visit my personal portfolio ↗</a>
+  <a href="https://xloc.id.vn">Visit Xuan Loc's portfolio ↗</a>
 </p>
 
 ---
